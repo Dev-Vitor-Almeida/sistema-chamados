@@ -10,7 +10,7 @@ const conexao = mysql.createConnection({
 });
 
 conexao.connect((erro) => {
-    if (erro){
+    if (erro) {
         console.error("Erro ao conectar: ", erro.message);
         return
     }
